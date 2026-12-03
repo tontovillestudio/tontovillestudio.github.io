@@ -42,6 +42,7 @@ h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0 0 .4em;letter-spaci
 .hero-copy{padding-bottom:96px}
 .hero .eyebrow{color:var(--sun)}
 .hero h1{font-size:clamp(2.5rem,5.4vw,4.1rem);font-weight:600}
+html.tr .hero h1{font-size:clamp(2.3rem,4.3vw,3.3rem)}
 .hero h1 .hl{background:linear-gradient(90deg,var(--sun),var(--coral) 55%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p.lead{font-size:1.18rem;color:rgba(255,255,255,.78);max-width:520px;margin:0 0 30px}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
