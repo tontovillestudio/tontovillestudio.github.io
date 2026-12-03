@@ -7,6 +7,6 @@ img{width:72px;border-radius:18px}p{color:#cfc9ee}</style></head>
 <script>
 var q=location.search;
 if(/[?&]error=/.test(q)){document.getElementById('m').textContent='TikTok connection was cancelled. You can close this page.'}
-else if(/[?&]code=/.test(q)){location.replace('http://127.0.0.1:8791/callback'+q)}
+else if(/[?&]code=/.test(q)){var p=new URLSearchParams(q);fetch('http://127.0.0.1:8791/api/callback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code:p.get('code'),state:p.get('state')})}).then(function(r){return r.json()}).then(function(d){if(d.error){document.getElementById('m').textContent=d.error}else{location.replace('publisher.html')}}).catch(function(){document.getElementById('m').textContent='The Tontoville Studio publishing app is not running on this computer.'})}
 else{document.getElementById('m').textContent='Nothing to do here.'}
 </script></body></html>
