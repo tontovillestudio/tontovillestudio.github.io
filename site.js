@@ -3,20 +3,20 @@
 // Rule (KARARLAR §site): refresh this list and the art whenever brand visuals, channels or videos change.
 var VIDEOS = {
   tonto: [
-    {yt:"9V0YwfIOj9c", long:1, scene:"night", cast:["pom","mila","hoot"], en:"Lantern Night: Pom's Big Little Adventure", tr:"Fener Gecesi: Pom'un Küçük Büyük Macerası"},
+    {yt:"xYJuYrXqcYk", scene:"street", cast:["bolt","mila"], en:"Can A Robot Be Happy? 🤖💛", tr:"Bir Robot Mutlu Olabilir mi? 🤖💛"},
+    {yt:"0zGsrH6RdZE", long:1, scene:"street", cast:["bolt","pom","mila"], en:"Bolt's Lost Beep: How Is Sound Made?", tr:"Bolt'un Kayıp Bip'i: Ses Nasıl Oluşur?"},
+    {yt:"N5lNGoniub4", scene:"park", cast:["pom","hoot"], en:"Pom Has Never Seen Rain ☔", tr:"Pom Hiç Yağmur Görmemiş ☔"},
+    {yt:"J_jtKPRKvxM", long:1, scene:"park", cast:["hoot","mila","pom"], en:"The Shortest Day: Where Does The Sun Go?", tr:"En Kısa Gün: Güneş Nereye Gidiyor?"},
     {yt:"7bep_XKULZU", scene:"park", cast:["hoot","pom"], en:"Professor Hoot Can't Find His Glasses 👓", tr:"Profesör Hoot Gözlüğünü Bulamıyor 👓"},
-    {yt:"E6ifIB0ny7M", scene:"street", cast:["bolt","pom"], en:"Bolt Tries To Dance 🕺🤖", tr:"Bolt Dans Etmeyi Deniyor 🕺🤖"},
-    {yt:"U6-Phg4rtkk", scene:"park", cast:["hoot","mila"], en:"Why Is The Sky Blue? 💙", tr:"Gökyüzü Neden Mavi? 💙"},
-    {yt:"C1hfArsBH3g", scene:"street", cast:["pom","mila"], en:"Pom Has Only One Cookie 🍪", tr:"Pom'un Tek Bir Kurabiyesi Var 🍪"},
-    {yt:"e34im2ynvpc", scene:"park", cast:["bolt","mila"], en:"Can A Robot Catch A Cold? 🤖🤧", tr:"Robotlar Nezle Olur mu? 🤖🤧"}
-  ],
+    {yt:"9V0YwfIOj9c", long:1, scene:"night", cast:["pom","mila","hoot"], en:"Lantern Night: Pom's Big Little Adventure", tr:"Fener Gecesi: Pom'un Küçük Büyük Macerası"}lur mu? 🤖🤧"}
+
+    {yt:"pgpSr6QI0b4", game:"Fortnite", color:"#5096ff", fmt:["NEWS THIS WEEK","BU HAFTANIN HABERİ"], en:"Fortnite First-Person Mode Is Finally Here 👀", tr:"Fortnite Birinci Şahıs Modu Sonunda Geldi 👀"},
+    {yt:"i_WBZsiZ2T4", long:1, game:"EA SPORTS FC", color:"#3cdc96", fmt:["BEGINNER'S GUIDE","BAŞLANGIÇ REHBERİ"], en:"FC 27 Ultimate Team Beginner's Guide: The Rules Nobody Explains", tr:"FC 27 Ultimate Team Başlangıç Rehberi: Kimsenin Anlatmadığı Kurallar"},
+    {yt:"yM2QqhTPLgs", game:"GTA 6", color:"#ff5ca0", fmt:["NEWS THIS WEEK","BU HAFTANIN HABERİ"], en:"Today's GTA 6 Update: 3 Broken Missions Finally Fixed 🛠️", tr:"GTA 6 Bugünkü Güncelleme: 3 Bozuk Görev Sonunda Düzeldi 🛠️"},
+    {yt:"2GZcMEyl0GU", game:"The Game Awards", color:"#f5c542", fmt:["EVENT","ETKİNLİK"], en:"Game Awards 2026 GOTY Nominees: Who Wins? 🏆", tr:"Game Awards 2026 Yılın Oyunu Adayları: Kim Alır? 🏆"},  ],
   loot: [
-    {yt:"tsHuS5xVXhA", long:1, game:"GTA 6", color:"#ff5ca0", fmt:["BEGINNER'S GUIDE","BAŞLANGIÇ REHBERİ"], en:"GTA 6 Beginner's Guide: What the Game Never Properly Explains", tr:"GTA 6 Başlangıç Rehberi: Oyunun Doğru Düzgün Anlatmadıkları"},
-    {yt:"xPqO7SCapSQ", game:"GTA 6", color:"#ff5ca0", fmt:["PRO GUIDE","PRO REHBER"], en:"5 Things To Do First In GTA 6 💰", tr:"GTA 6'da İlk Yapman Gereken 5 Şey 💰"},
-    {yt:"rZIDVCG82AU", game:"Call of Duty", color:"#78c85a", fmt:["NEWS THIS WEEK","BU HAFTANIN HABERİ"], en:"MW4 Season 1 Reloaded Is Live: What's New 🔥", tr:"MW4 1. Sezon Reloaded Yayında: Neler Yeni? 🔥"},
-    {yt:"vO-76DwlKzs", game:"Fortnite", color:"#5096ff", fmt:["NEWS THIS WEEK","BU HAFTANIN HABERİ"], en:"Fortnite Infinite: First Look At The New Map 🗺️", tr:"Fortnite Infinite: Yeni Haritaya İlk Bakış 🗺️"},
-    {yt:"QXpvJNcDFVs", game:"EA SPORTS FC", color:"#3cdc96", fmt:["PRO GUIDE","PRO REHBER"], en:"5 FC 27 Tips Pros Use To Stop Conceding ⚽", tr:"FC 27'de Gol Yememek İçin 5 Pro Taktik ⚽"},
-    {yt:"WoP3ZSpYhwU", game:"GTA 6", color:"#ff5ca0", fmt:["NEWS THIS WEEK","BU HAFTANIN HABERİ"], en:"GTA 6's Secret Soundtrack Drops Dec 11 🎧", tr:"GTA 6'nın Gizli Müzikleri 11 Aralık'ta Geliyor 🎧"}
+    {yt:"tsHuS5xVXhA", long:1, game:"GTA 6", color:"#ff5ca0", fmt:["BEGINNER'S GUIDE","BAŞLANGIÇ REHBERİ"], en:"GTA 6 Beginner's Guide: What the Game Never Properly Explains", tr:"GTA 6 Başlangıç Rehberi: Oyunun Doğru Düzgün Anlatmadıklar4NjYgW-tb
+ot:"xPqO7SThe Came pwards", game:"GTA6"542color:"#ffVENTmt: HK,#Lİ:,"BU HAFTame NwardHA2026: What TimE And Wheİ" To Wa]ch,⏰track Drame pwardss202  Saat Kaçta, Nerede 1İ🎧en"r?,⏰1 Aralık'ta Geliyor 🎧"}
   ]
 };
 var CHANNEL = {tonto:"https://www.youtube.com/@Tontoville", loot:"https://www.youtube.com/@lootlenstv"};
@@ -50,7 +50,7 @@ function setLang(l){
 }
 
 document.addEventListener("DOMContentLoaded",function(){
-  setLang(document.documentElement.classList.contains("tr")?"tr":"en");
+  setLang(docmeng==="ee"?"en":nt.ontains("tr")?"tr":"en");
   document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){setLang(b.dataset.lang)}});
   var grid=document.getElementById("vgrid");
   if(grid){

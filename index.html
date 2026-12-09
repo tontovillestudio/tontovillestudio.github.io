@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr" class="tr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Tontoville Studio – Original cartoons &amp; game intel</title>
-<meta name="description" content="Tontoville Studio is an independent media studio making original 3D cartoons for young kids (Tontoville) and daily video game news, secrets and guides with a GTA 6 focus (LootLens). In English, with Turkish audio on YouTube.">
+<title>Tontoville Studio – Çocuklar için 3D çizgi film ve oyun haberleri</title>
+<meta name="description" content="Tontoville Studio bağımsız bir medya stüdyosu: küçük çocuklar için özgün 3D çizgi filmler (Tontoville) ve GTA 6 ağırlıklı günlük oyun haberleri, sırlar ve rehberler (LootLens). Videolar Türkçe; YouTube'da İngilizce ses seçeneği var.">
 <meta property="og:title" content="Tontoville Studio">
-<meta property="og:description" content="Original 3D cartoons for young kids and daily game news, guides and secrets.">
+<meta property="og:description" content="Küçük çocuklar için özgün 3D çizgi filmler ve günlük oyun haberleri, rehberler, sırlar.">
+<meta property="og:locale" content="tr_TR">
 <meta property="og:image" content="https://tontovillestudio.github.io/img/og-tontoville.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#16122b">
@@ -16,7 +17,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <style>html:not(.tr) .tr,html.tr .en{display:none!important}</style>
-<script>(function(){var l=localStorage.getItem('lang')||((navigator.language||'').toLowerCase().indexOf('tr')===0?'tr':'en');if(l==='tr'){document.documentElement.classList.add('tr');document.documentElement.lang='tr'}})()</script>
+<script>(function(){var l=localStorage.getItem('lang')||'tr';if(l==='en'){document.documentElement.classList.remove('tr');document.documentElement.lang='en'}})()</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -36,7 +37,7 @@
       <a href="#follow"><span class="en">Follow</span><span class="tr">Takip et</span></a>
       <a href="#about"><span class="en">About</span><span class="tr">Hakkımızda</span></a>
     </div>
-    <div class="lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="tr">TR</button></div>
+    <div class="lang" role="group" aria-label="Language"><button data-lang="tr">TR</button><button data-lang="en">EN</button></div>
     <button class="burger" aria-label="Menu" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
   </div>
 </nav>
@@ -46,7 +47,7 @@
     <div class="hero-copy">
       <span class="eyebrow"><span class="en">Independent media studio</span><span class="tr">Bağımsız medya stüdyosu</span></span>
       <h1><span class="en">Stories that make families <span class="hl">smile</span>. Game news that saves you <span class="hl">time</span>.</span><span class="tr">Aileleri <span class="hl">gülümseten</span> hikâyeler. Oyunculara <span class="hl">zaman kazandıran</span> haberler.</span></h1>
-      <p class="lead"><span class="en">We make original Shorts and full-length videos for two channels: the cozy 3D cartoon world of Tontoville, and LootLens, your daily lens on gaming with a big focus on GTA 6. In English, with a Turkish audio track on YouTube.</span><span class="tr">İki kanal için özgün kısa ve uzun videolar üretiyoruz: sıcacık 3D çizgi film dünyası Tontoville ve GTA 6 ağırlıklı, oyun dünyasına her gün yakından bakan LootLens. İngilizce; YouTube'da Türkçe ses seçeneğiyle.</span></p>
+      <p class="lead"><span class="en">We make original Shorts and full-length videos for two channels: the cozy 3D cartoon world of Tontoville, and LootLens, your daily lens on gaming with a big focus on GTA 6. In Turkish, with an English audio track on YouTube.</span><span class="tr">İki kanal için özgün kısa ve uzun videolar üretiyoruz: sıcacık 3D çizgi film dünyası Tontoville ve GTA 6 ağırlıklı, oyun dünyasına her gün yakından bakan LootLens. Videolarımız Türkçe; YouTube'da İngilizce ses seçeneği de var.</span></p>
       <div class="btns">
         <a class="btn btn-primary" href="https://www.youtube.com/@Tontoville" target="_blank" rel="noopener"><svg><use href="#i-yt"/></svg><span class="en">Watch Tontoville</span><span class="tr">Tontoville'i izle</span></a>
         <a class="btn btn-ghost" href="https://www.youtube.com/@lootlenstv" target="_blank" rel="noopener"><svg><use href="#i-yt"/></svg><span class="en">Watch LootLens</span><span class="tr">LootLens'i izle</span></a>
@@ -62,7 +63,7 @@
   <div class="stats">
     <div class="wrap">
       <div class="stat"><b>2</b><span class="en">channels</span><span class="tr">kanal</span></div>
-      <div class="stat"><b>EN · TR</b><span class="en">audio tracks</span><span class="tr">ses dili</span></div>
+      <div class="stat"><b>TR · EN</b><span class="en">audio tracks</span><span class="tr">ses dili</span></div>
       <div class="stat"><b>4</b><span class="en">platforms</span><span class="tr">platform</span></div>
       <div class="stat"><b>100%</b><span class="en">original content</span><span class="tr">özgün içerik</span></div>
     </div>
@@ -169,16 +170,18 @@
     <div class="section-head reveal">
       <span class="eyebrow" style="color:var(--sun)"><span class="en">Follow us</span><span class="tr">Bizi takip edin</span></span>
       <h2><span class="en">Watch wherever you scroll</span><span class="tr">Nerede geziniyorsanız oradayız</span></h2>
-      <p><span class="en">New Shorts every day and full-length videos every week. Instagram, TikTok and Facebook are in English; YouTube also has a Turkish audio track.</span><span class="tr">Her gün yeni kısa video, her hafta uzun video. Instagram, TikTok ve Facebook İngilizce; YouTube'da Türkçe ses seçeneği de var.</span></p>
+      <p><span class="en">New Shorts every day and full-length videos every week. Everything is in Turkish; YouTube also has an English audio track.</span><span class="tr">Her gün yeni kısa video, her hafta uzun video. Tüm hesaplarımız Türkçe; YouTube'da İngilizce ses seçeneği de var.</span></p>
     </div>
     <div class="sgrid">
       <a class="scard reveal" href="https://www.youtube.com/@Tontoville" target="_blank" rel="noopener" style="--b:#ff2d2d"><span class="ico"><svg><use href="#i-yt"/></svg></span><div><b>@Tontoville</b><span>YouTube · <span class="en">cartoons</span><span class="tr">çizgi film</span></span></div></a>
       <a class="scard reveal" href="https://www.tiktok.com/@tontoville.tv" target="_blank" rel="noopener" style="--b:#111"><span class="ico"><svg><use href="#i-tt"/></svg></span><div><b>@tontoville.tv</b><span>TikTok · <span class="en">cartoons</span><span class="tr">çizgi film</span></span></div></a>
       <a class="scard reveal" href="https://www.instagram.com/tontoville/" target="_blank" rel="noopener" style="--b:linear-gradient(135deg,#feda75,#d62976 55%,#4f5bd5)"><span class="ico"><svg><use href="#i-ig"/></svg></span><div><b>@tontoville</b><span>Instagram · <span class="en">cartoons</span><span class="tr">çizgi film</span></span></div></a>
+      <a class="scard reveal" href="https://www.facebook.com/1397778746763276" target="_blank" rel="noopener" style="--b:#1877f2"><span class="ico"><svg><use href="#i-fb"/></svg></span><div><b>Tontoville</b><span>Facebook · <span class="en">cartoons</span><span class="tr">çizgi film</span></span></div></a>
       <a class="scard reveal" href="mailto:tontovillestudio@gmail.com" style="--b:var(--sun)"><span class="ico"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7l-8 5z" fill="#16122b"/></svg></span><div><b><span class="en">Say hello</span><span class="tr">Merhaba deyin</span></b><span>tontovillestudio@gmail.com</span></div></a>
       <a class="scard reveal" href="https://www.youtube.com/@lootlenstv" target="_blank" rel="noopener" style="--b:#ff2d2d"><span class="ico"><svg><use href="#i-yt"/></svg></span><div><b>@lootlenstv</b><span>YouTube · <span class="en">gaming</span><span class="tr">oyun</span></span></div></a>
       <a class="scard reveal" href="https://www.tiktok.com/@lootlens.gaming" target="_blank" rel="noopener" style="--b:#111"><span class="ico"><svg><use href="#i-tt"/></svg></span><div><b>@lootlens.gaming</b><span>TikTok · <span class="en">gaming</span><span class="tr">oyun</span></span></div></a>
       <a class="scard reveal" href="https://www.instagram.com/lootlens.gaming/" target="_blank" rel="noopener" style="--b:linear-gradient(135deg,#feda75,#d62976 55%,#4f5bd5)"><span class="ico"><svg><use href="#i-ig"/></svg></span><div><b>@lootlens.gaming</b><span>Instagram · <span class="en">gaming</span><span class="tr">oyun</span></span></div></a>
+      <a class="scard reveal" href="https://www.facebook.com/1388862967654217" target="_blank" rel="noopener" style="--b:#1877f2"><span class="ico"><svg><use href="#i-fb"/></svg></span><div><b>LootLens</b><span>Facebook · <span class="en">gaming</span><span class="tr">oyun</span></span></div></a>
       <a class="scard reveal" href="mailto:lootlensstudio@gmail.com" style="--b:var(--cyan)"><span class="ico"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7l-8 5z" fill="#16122b"/></svg></span><div><b><span class="en">Game tips?</span><span class="tr">Oyun önerisi?</span></b><span>lootlensstudio@gmail.com</span></div></a>
     </div>
   </div>
@@ -211,7 +214,7 @@
     <div class="grid">
       <div>
         <a class="logo" href="#top" style="margin-bottom:12px"><img src="icon.svg" alt="">Tontoville Studio</a>
-        <p style="margin:0;max-width:320px"><span class="en">Original 3D cartoons for kids and daily game intel. English, with Turkish audio on YouTube.</span><span class="tr">Çocuklar için özgün 3D çizgi filmler ve günlük oyun haberleri. İngilizce; YouTube'da Türkçe ses.</span></p>
+        <p style="margin:0;max-width:320px"><span class="en">Original 3D cartoons for kids and daily game intel. In Turkish, with English audio on YouTube.</span><span class="tr">Çocuklar için özgün 3D çizgi filmler ve günlük oyun haberleri. Türkçe; YouTube'da İngilizce ses seçeneği.</span></p>
       </div>
       <div><h5>Tontoville</h5><a href="https://www.youtube.com/@Tontoville">YouTube</a><a href="https://www.tiktok.com/@tontoville.tv">TikTok</a><a href="https://www.instagram.com/tontoville/">Instagram</a><a href="https://www.facebook.com/1397778746763276">Facebook</a></div>
       <div><h5>LootLens</h5><a href="https://www.youtube.com/@lootlenstv">YouTube</a><a href="https://www.tiktok.com/@lootlens.gaming">TikTok</a><a href="https://www.instagram.com/lootlens.gaming/">Instagram</a><a href="https://www.facebook.com/1388862967654217">Facebook</a></div>

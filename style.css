@@ -139,7 +139,7 @@ html.tr .hero h1{font-size:clamp(2.3rem,4.3vw,3.3rem)}
 .follow::before{content:"";position:absolute;inset:0;background:radial-gradient(500px 300px at 85% 20%,rgba(155,107,255,.35),transparent 70%),radial-gradient(500px 300px at 10% 90%,rgba(255,107,91,.25),transparent 70%)}
 .follow .wrap{position:relative}
 .follow .section-head p{color:rgba(255,255,255,.7)}
-.sgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
 .scard{display:flex;flex-direction:column;gap:14px;text-decoration:none;padding:22px;border-radius:20px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);transition:.25s}
 .scard:hover{background:rgba(255,255,255,.12);transform:translateY(-4px)}
 .scard .ico{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:var(--b)}
