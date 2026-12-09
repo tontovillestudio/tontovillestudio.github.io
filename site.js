@@ -42,16 +42,16 @@ function renderVideos(tab){
   document.getElementById("allvids").href = CHANNEL[tab];
 }
 
-function setLang(l){
+function setLang(l, save){
   var h=document.documentElement;
   h.classList.toggle("tr", l==="tr"); h.lang=l;
-  try{localStorage.setItem("lang",l)}catch(e){}
+  if(save){try{localStorage.setItem("site_lang",l)}catch(e){}}
   document.querySelectorAll(".lang button").forEach(function(b){b.classList.toggle("on", b.dataset.lang===l)});
 }
 
 document.addEventListener("DOMContentLoaded",function(){
   setLang(document.documentElement.lang==="en"?"en":"tr");
-  document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){setLang(b.dataset.lang)}});
+  document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){setLang(b.dataset.lang, true)}});
   var grid=document.getElementById("vgrid");
   if(grid){
     renderVideos("tonto");
