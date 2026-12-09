@@ -8,15 +8,15 @@ var VIDEOS = {
     {yt:"N5lNGoniub4", scene:"park", cast:["pom","hoot"], en:"Pom Has Never Seen Rain ☔", tr:"Pom Hiç Yağmur Görmemiş ☔"},
     {yt:"J_jtKPRKvxM", long:1, scene:"park", cast:["hoot","mila","pom"], en:"The Shortest Day: Where Does The Sun Go?", tr:"En Kısa Gün: Güneş Nereye Gidiyor?"},
     {yt:"7bep_XKULZU", scene:"park", cast:["hoot","pom"], en:"Professor Hoot Can't Find His Glasses 👓", tr:"Profesör Hoot Gözlüğünü Bulamıyor 👓"},
-    {yt:"9V0YwfIOj9c", long:1, scene:"night", cast:["pom","mila","hoot"], en:"Lantern Night: Pom's Big Little Adventure", tr:"Fener Gecesi: Pom'un Küçük Büyük Macerası"}lur mu? 🤖🤧"}
-
+    {yt:"9V0YwfIOj9c", long:1, scene:"night", cast:["pom","mila","hoot"], en:"Lantern Night: Pom's Big Little Adventure", tr:"Fener Gecesi: Pom'un Küçük Büyük Macerası"}
+  ],
+  loot: [
     {yt:"pgpSr6QI0b4", game:"Fortnite", color:"#5096ff", fmt:["NEWS THIS WEEK","BU HAFTANIN HABERİ"], en:"Fortnite First-Person Mode Is Finally Here 👀", tr:"Fortnite Birinci Şahıs Modu Sonunda Geldi 👀"},
     {yt:"i_WBZsiZ2T4", long:1, game:"EA SPORTS FC", color:"#3cdc96", fmt:["BEGINNER'S GUIDE","BAŞLANGIÇ REHBERİ"], en:"FC 27 Ultimate Team Beginner's Guide: The Rules Nobody Explains", tr:"FC 27 Ultimate Team Başlangıç Rehberi: Kimsenin Anlatmadığı Kurallar"},
     {yt:"yM2QqhTPLgs", game:"GTA 6", color:"#ff5ca0", fmt:["NEWS THIS WEEK","BU HAFTANIN HABERİ"], en:"Today's GTA 6 Update: 3 Broken Missions Finally Fixed 🛠️", tr:"GTA 6 Bugünkü Güncelleme: 3 Bozuk Görev Sonunda Düzeldi 🛠️"},
-    {yt:"2GZcMEyl0GU", game:"The Game Awards", color:"#f5c542", fmt:["EVENT","ETKİNLİK"], en:"Game Awards 2026 GOTY Nominees: Who Wins? 🏆", tr:"Game Awards 2026 Yılın Oyunu Adayları: Kim Alır? 🏆"},  ],
-  loot: [
-    {yt:"tsHuS5xVXhA", long:1, game:"GTA 6", color:"#ff5ca0", fmt:["BEGINNER'S GUIDE","BAŞLANGIÇ REHBERİ"], en:"GTA 6 Beginner's Guide: What the Game Never Properly Explains", tr:"GTA 6 Başlangıç Rehberi: Oyunun Doğru Düzgün Anlatmadıklar4NjYgW-tb
-ot:"xPqO7SThe Came pwards", game:"GTA6"542color:"#ffVENTmt: HK,#Lİ:,"BU HAFTame NwardHA2026: What TimE And Wheİ" To Wa]ch,⏰track Drame pwardss202  Saat Kaçta, Nerede 1İ🎧en"r?,⏰1 Aralık'ta Geliyor 🎧"}
+    {yt:"2GZcMEyl0GU", game:"The Game Awards", color:"#f5c542", fmt:["EVENT","ETKİNLİK"], en:"Game Awards 2026 GOTY Nominees: Who Wins? 🏆", tr:"Game Awards 2026 Yılın Oyunu Adayları: Kim Alır? 🏆"},
+    {yt:"tsHuS5xVXhA", long:1, game:"GTA 6", color:"#ff5ca0", fmt:["BEGINNER'S GUIDE","BAŞLANGIÇ REHBERİ"], en:"GTA 6 Beginner's Guide: What the Game Never Properly Explains", tr:"GTA 6 Başlangıç Rehberi: Oyunun Doğru Düzgün Anlatmadıkları"},
+    {yt:"4NjYgW-tb7o", game:"The Game Awards", color:"#f5c542", fmt:["EVENT","ETKİNLİK"], en:"Game Awards 2026: What Time And Where To Watch ⏰", tr:"Game Awards 2026 Saat Kaçta, Nereden İzlenir? ⏰"}
   ]
 };
 var CHANNEL = {tonto:"https://www.youtube.com/@Tontoville", loot:"https://www.youtube.com/@lootlenstv"};
@@ -50,7 +50,7 @@ function setLang(l){
 }
 
 document.addEventListener("DOMContentLoaded",function(){
-  setLang(docmeng==="ee"?"en":nt.ontains("tr")?"tr":"en");
+  setLang(document.documentElement.lang==="en"?"en":"tr");
   document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){setLang(b.dataset.lang)}});
   var grid=document.getElementById("vgrid");
   if(grid){
