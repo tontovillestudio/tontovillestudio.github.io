@@ -27,8 +27,18 @@ const api=(p,b)=>fetch(API+p,b?{method:'POST',headers:{'Content-Type':'applicati
 const PRIV={PUBLIC_TO_EVERYONE:'Everyone',MUTUAL_FOLLOW_FRIENDS:'Friends',FOLLOWER_OF_CREATOR:'Followers',SELF_ONLY:'Only me'};
 const MUSIC="<a href='https://www.tiktok.com/legal/page/global/music-usage-confirmation/en' target=_blank>Music Usage Confirmation</a>";
 const BC="<a href='https://www.tiktok.com/legal/page/global/bc-policy/en' target=_blank>Branded Content Policy</a>";
+const ABOUT=`<div class=card><h2 style="margin-top:0">About Tontoville Studio Publisher</h2>
+<p>Tontoville Studio Publisher is the publishing tool of Tontoville Studio, a small media studio that makes original animated cartoons (Tontoville) and game-news videos (LootLens). Our team uses it to publish the studio's finished videos to the studio's TikTok brand accounts, as part of the same workflow we use for YouTube, Instagram and Facebook.</p>
+<h3>How it works</h3>
+<ol>
+<li><b>Connect a TikTok account</b> with Login Kit ("Continue with TikTok"). We only read basic profile info (display name and avatar) to show which account the video will be posted to.</li>
+<li><b>Review each video before it is posted.</b> A team member sees a preview of the exact video file, edits the caption, chooses who can view the video (no default is pre-selected), sets comment / duet / stitch (off by default) and the content disclosure, and accepts TikTok's Music Usage Confirmation.</li>
+<li><b>Post with the Content Posting API</b> only after the team member presses "Post to TikTok". Nothing is posted automatically without that confirmation. The page then shows the posting status.</li>
+</ol>
+<p class=muted>The posting screen runs inside the studio's own production environment, which holds the rendered video files, so it is only available to the studio team. Videos are our own original work; AI-assisted scenes are labeled as AI-generated content.</p>
+<p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="index.html">Tontoville Studio</a> · <a href="mailto:tontovillestudio@gmail.com">Contact</a></p></div>`;
 async function load(){
-  let d; try{d=await api('/api/me')}catch(e){app.innerHTML='<div class="card err">The Tontoville Studio publishing app is not running on this computer.</div>';return}
+  let d; try{d=await api('/api/me')}catch(e){app.innerHTML=ABOUT;return}
   if(!d.connected){app.innerHTML=`<div class=card><h2 style="margin-top:0">Connect your TikTok account</h2>
    <p class=muted>Tontoville Studio Publisher posts the studio's own finished cartoons to the TikTok account you connect.
    We only read your basic profile (name and avatar) and post only the videos you choose on this page.</p>
