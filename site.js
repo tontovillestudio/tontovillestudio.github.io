@@ -3,20 +3,20 @@
 // Rule (KARARLAR §site): refresh this list and the art whenever brand visuals, channels or videos change.
 var VIDEOS = {
   tonto: [
+    {yt:"A1PKafyj62Y", long:1, scene:"park", cast:["mila","pom","bolt"], en:"The Counting Picnic: How Do We Share Fairly?", tr:"Saymayı Öğrenelim: Sayı Pikniği"},
+    {yt:"uLVHSrEjxw8", scene:"park", cast:["mila","bolt","pom"], en:"Mila Is Scared Of The Big Slide 🛝", tr:"Mila Büyük Kaydıraktan Korkuyor 🛝"},
+    {yt:"L8GBcZNtcms", scene:"night", cast:["pom","hoot"], en:"Pom Tries To Count Every Star ⭐", tr:"Pom Bütün Yıldızları Saymaya Çalışıyor ⭐"},
     {yt:"xYJuYrXqcYk", scene:"street", cast:["bolt","mila"], en:"Can A Robot Be Happy? 🤖💛", tr:"Bir Robot Mutlu Olabilir mi? 🤖💛"},
     {yt:"0zGsrH6RdZE", long:1, scene:"street", cast:["bolt","pom","mila"], en:"Bolt's Lost Beep: How Is Sound Made?", tr:"Bolt'un Kayıp Bip'i: Ses Nasıl Oluşur?"},
-    {yt:"N5lNGoniub4", scene:"park", cast:["pom","hoot"], en:"Pom Has Never Seen Rain ☔", tr:"Pom Hiç Yağmur Görmemiş ☔"},
-    {yt:"J_jtKPRKvxM", long:1, scene:"park", cast:["hoot","mila","pom"], en:"The Shortest Day: Where Does The Sun Go?", tr:"En Kısa Gün: Güneş Nereye Gidiyor?"},
-    {yt:"7bep_XKULZU", scene:"park", cast:["hoot","pom"], en:"Professor Hoot Can't Find His Glasses 👓", tr:"Profesör Hoot Gözlüğünü Bulamıyor 👓"},
-    {yt:"9V0YwfIOj9c", long:1, scene:"night", cast:["pom","mila","hoot"], en:"Lantern Night: Pom's Big Little Adventure", tr:"Fener Gecesi: Pom'un Küçük Büyük Macerası"}
+    {yt:"N5lNGoniub4", scene:"park", cast:["pom","hoot"], en:"Pom Has Never Seen Rain ☔", tr:"Pom Hiç Yağmur Görmemiş ☔"}
   ],
   loot: [
+    {yt:"I6nmkyiTw5Y", game:"GTA 6", color:"#ff5ca0", fmt:["SECRETS","SIRLAR"], en:"GTA 6 Secrets #3: The UFO Nobody Sees In Kelly County 🛸", tr:"GTA 6 Sırları #3: Kelly County'de Kimsenin Görmediği UFO 🛸"},
+    {yt:"u27a8HptUOY", long:1, game:"GTA 6", color:"#ff5ca0", fmt:["MONEY GUIDE","PARA REHBERİ"], en:"GTA 6 Money Guide: Fastest Way to Get Rich, Chapter by Chapter", tr:"GTA 6 Para Rehberi: Bölüm Bölüm En Hızlı Zengin Olma Yolu"},
+    {yt:"vzUgqrPqPYo", game:"GTA 6", color:"#ff5ca0", fmt:["SECRETS","SIRLAR"], en:"GTA 6 Secrets #2: The Dog That Saves You At Sea 🐶", tr:"GTA 6 Sırları #2: Denizde Seni Kurtaran Köpek 🐶"},
+    {yt:"xL1CUVStQNo", game:"GTA 6", color:"#ff5ca0", fmt:["SECRETS","SIRLAR"], en:"GTA 6 Secrets #1: The Statue That Beeps At You 🐴", tr:"GTA 6 Sırları #1: Sana Bip Diye Öten Heykel 🐴"},
     {yt:"pgpSr6QI0b4", game:"Fortnite", color:"#5096ff", fmt:["NEWS THIS WEEK","BU HAFTANIN HABERİ"], en:"Fortnite First-Person Mode Is Finally Here 👀", tr:"Fortnite Birinci Şahıs Modu Sonunda Geldi 👀"},
-    {yt:"i_WBZsiZ2T4", long:1, game:"EA SPORTS FC", color:"#3cdc96", fmt:["BEGINNER'S GUIDE","BAŞLANGIÇ REHBERİ"], en:"FC 27 Ultimate Team Beginner's Guide: The Rules Nobody Explains", tr:"FC 27 Ultimate Team Başlangıç Rehberi: Kimsenin Anlatmadığı Kurallar"},
-    {yt:"yM2QqhTPLgs", game:"GTA 6", color:"#ff5ca0", fmt:["NEWS THIS WEEK","BU HAFTANIN HABERİ"], en:"Today's GTA 6 Update: 3 Broken Missions Finally Fixed 🛠️", tr:"GTA 6 Bugünkü Güncelleme: 3 Bozuk Görev Sonunda Düzeldi 🛠️"},
-    {yt:"2GZcMEyl0GU", game:"The Game Awards", color:"#f5c542", fmt:["EVENT","ETKİNLİK"], en:"Game Awards 2026 GOTY Nominees: Who Wins? 🏆", tr:"Game Awards 2026 Yılın Oyunu Adayları: Kim Alır? 🏆"},
-    {yt:"tsHuS5xVXhA", long:1, game:"GTA 6", color:"#ff5ca0", fmt:["BEGINNER'S GUIDE","BAŞLANGIÇ REHBERİ"], en:"GTA 6 Beginner's Guide: What the Game Never Properly Explains", tr:"GTA 6 Başlangıç Rehberi: Oyunun Doğru Düzgün Anlatmadıkları"},
-    {yt:"4NjYgW-tb7o", game:"The Game Awards", color:"#f5c542", fmt:["EVENT","ETKİNLİK"], en:"Game Awards 2026: What Time And Where To Watch ⏰", tr:"Game Awards 2026 Saat Kaçta, Nereden İzlenir? ⏰"}
+    {yt:"i_WBZsiZ2T4", long:1, game:"EA SPORTS FC", color:"#3cdc96", fmt:["BEGINNER'S GUIDE","BAŞLANGIÇ REHBERİ"], en:"FC 27 Ultimate Team Beginner's Guide: The Rules Nobody Explains", tr:"FC 27 Ultimate Team Başlangıç Rehberi: Kimsenin Anlatmadığı Kurallar"}
   ]
 };
 var CHANNEL = {tonto:"https://www.youtube.com/@Tontoville", loot:"https://www.youtube.com/@lootlenstv"};
