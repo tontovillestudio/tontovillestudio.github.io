@@ -3,20 +3,22 @@
 // Rule (KARARLAR §site): refresh this list and the art whenever brand visuals, channels or videos change.
 var VIDEOS = {
   tonto: [
-    {yt:"A1PKafyj62Y", long:1, scene:"park", cast:["mila","pom","bolt"], en:"The Counting Picnic: How Do We Share Fairly?", tr:"Saymayı Öğrenelim: Sayı Pikniği"},
-    {yt:"uLVHSrEjxw8", scene:"park", cast:["mila","bolt","pom"], en:"Mila Is Scared Of The Big Slide 🛝", tr:"Mila Büyük Kaydıraktan Korkuyor 🛝"},
-    {yt:"L8GBcZNtcms", scene:"night", cast:["pom","hoot"], en:"Pom Tries To Count Every Star ⭐", tr:"Pom Bütün Yıldızları Saymaya Çalışıyor ⭐"},
-    {yt:"xYJuYrXqcYk", scene:"street", cast:["bolt","mila"], en:"Can A Robot Be Happy? 🤖💛", tr:"Bir Robot Mutlu Olabilir mi? 🤖💛"},
-    {yt:"0zGsrH6RdZE", long:1, scene:"street", cast:["bolt","pom","mila"], en:"Bolt's Lost Beep: How Is Sound Made?", tr:"Bolt'un Kayıp Bip'i: Ses Nasıl Oluşur?"},
-    {yt:"N5lNGoniub4", scene:"park", cast:["pom","hoot"], en:"Pom Has Never Seen Rain ☔", tr:"Pom Hiç Yağmur Görmemiş ☔"}
+    {yt:"WxfdnGcjkew", scene:"street", cast:["bolt","mila","pom"], en:"Taking Turns: Bolt Always Goes First", tr:"Sırayla Oynamak: Bolt Hep İlk"},
+    {yt:"2lOhhDDUdS4", long:1, scene:"park", cast:["mila","pom","bolt","hoot"], en:"The Great Shape Hunt: Where Do Shapes Hide?", tr:"Şekilleri Öğren: Büyük Şekil Avı"},
+    {yt:"TlLYTjH4uTE", scene:"night", cast:["hoot","pom"], en:"Why Are Winter Birds So Puffy?", tr:"Kışın Kuşlar Neden Kabarır?"},
+    {yt:"thiZsyz2ZHo", scene:"park", cast:["pom","hoot"], en:"Why Can We See Our Breath?", tr:"Soğukta Nefes Neden Görünür?"},
+    {yt:"YkwnJ4Vgk-c", scene:"park", cast:["pom","bolt"], en:"Help Pom's Seed Grow! 🌱", tr:"Pom'un Tohumuna Yardım Et! 🌱"},
+    {yt:"DD2JTV0TkxM", scene:"park", cast:["bolt","mila"], en:"Who Broke The Kite? 🪁", tr:"Uçurtmayı Kim Yırttı? 🪁"}
   ],
   loot: [
-    {yt:"I6nmkyiTw5Y", game:"GTA 6", color:"#ff5ca0", fmt:["SECRETS","SIRLAR"], en:"GTA 6 Secrets #3: The UFO Nobody Sees In Kelly County 🛸", tr:"GTA 6 Sırları #3: Kelly County'de Kimsenin Görmediği UFO 🛸"},
-    {yt:"u27a8HptUOY", long:1, game:"GTA 6", color:"#ff5ca0", fmt:["MONEY GUIDE","PARA REHBERİ"], en:"GTA 6 Money Guide: Fastest Way to Get Rich, Chapter by Chapter", tr:"GTA 6 Para Rehberi: Bölüm Bölüm En Hızlı Zengin Olma Yolu"},
-    {yt:"vzUgqrPqPYo", game:"GTA 6", color:"#ff5ca0", fmt:["SECRETS","SIRLAR"], en:"GTA 6 Secrets #2: The Dog That Saves You At Sea 🐶", tr:"GTA 6 Sırları #2: Denizde Seni Kurtaran Köpek 🐶"},
-    {yt:"xL1CUVStQNo", game:"GTA 6", color:"#ff5ca0", fmt:["SECRETS","SIRLAR"], en:"GTA 6 Secrets #1: The Statue That Beeps At You 🐴", tr:"GTA 6 Sırları #1: Sana Bip Diye Öten Heykel 🐴"},
-    {yt:"pgpSr6QI0b4", game:"Fortnite", color:"#5096ff", fmt:["NEWS THIS WEEK","BU HAFTANIN HABERİ"], en:"Fortnite First-Person Mode Is Finally Here 👀", tr:"Fortnite Birinci Şahıs Modu Sonunda Geldi 👀"},
-    {yt:"i_WBZsiZ2T4", long:1, game:"EA SPORTS FC", color:"#3cdc96", fmt:["BEGINNER'S GUIDE","BAŞLANGIÇ REHBERİ"], en:"FC 27 Ultimate Team Beginner's Guide: The Rules Nobody Explains", tr:"FC 27 Ultimate Team Başlangıç Rehberi: Kimsenin Anlatmadığı Kurallar"}
+    {yt:"32WKo0LN0_c", game:"The Witcher 4", color:"#f5c542", fmt:["NEWS","HABER"], en:"The Witcher 4: Lady Gaga Joins, 2028 Target 🐺", tr:"The Witcher 4: Kadroda Lady Gaga, Hedef 2028 🐺"},
+    {yt:"xsXRfC02zHg", game:"BioShock", color:"#c8553d", fmt:["NEWS","HABER"], en:"BioShock Remake Announced With a Major Twist", tr:"BioShock Remake Duyuruldu ve Büyük Sürprizi Var"},
+    {yt:"AJ9zqSHDSbA", game:"GTA 6", color:"#ff5ca0", fmt:["SECRETS","SIRLAR"], en:"GTA 6 Race Challenges: The 3 Golds You Can Skip 🥇", tr:"GTA 6 Race Challenge: Atlayabileceğin 3 Altın 🥇"},
+    {yt:"eKhIRn21Ghg", game:"GTA 6", color:"#ff5ca0", fmt:["SECRETS","SIRLAR"], en:"GTA 6 Races: 3 Groups You Can Play Right Now 🏁", tr:"GTA 6 Yarışları: Hemen Girebileceğin 3 Grup 🏁"},
+    {yt:"NKXAOapY2xw", game:"GTA 6", color:"#ff5ca0", fmt:["SECRETS","SIRLAR"], en:"GTA 6: Follow The Parrot For Free Early Cash 🦜", tr:"GTA 6: Papağanı Takip Et, Başta Bedava Para Kazan 🦜"},
+    {yt:"8ALqPvo_b-o", game:"GTA 6", color:"#ff5ca0", fmt:["SECRETS","SIRLAR"], en:"GTA 6 Demolition Derby: The $6,300 Catch Nobody Explains 💥", tr:"GTA 6 Derby: Kimsenin Söylemediği 6.300 Dolarlık Şart 💥"},
+    {yt:"hpoxgzo9dTo", game:"TGA 2026", color:"#ffb020", fmt:["TGA 2026","TGA 2026"], en:"TGA 2026 #4: All 8 GTA 6 Nominations In 25 Seconds 🏆", tr:"TGA 2026 #4: GTA 6'nın 8 Adaylığı 25 Saniyede 🏆"},
+    {yt:"cWT2NqwQRHI", long:1, game:"TGA 2026", color:"#ffb020", fmt:["TGA 2026 RECAP","TGA 2026 ÖZET"], en:"The Game Awards 2026: Every Big Winner And Reveal (GTA 6 Won 7 of 8)", tr:"The Game Awards 2026: Kazananlar ve Duyurular (GTA 6 7 Ödül Aldı)"}
   ]
 };
 var CHANNEL = {tonto:"https://www.youtube.com/@Tontoville", loot:"https://www.youtube.com/@lootlenstv"};
